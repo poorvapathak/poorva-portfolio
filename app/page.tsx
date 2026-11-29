@@ -11,8 +11,8 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <SelectedWork />
       <ExperienceSection />
+      <SelectedWork />
       <About />
       <Toolkit />
       <PublicationSection />
