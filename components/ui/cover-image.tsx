@@ -18,7 +18,8 @@ export function CoverImage({
   sizes?: string;
   className?: string;
 }) {
-  const [loaded, setLoaded] = useState(false);
+  // Above-the-fold (priority) images show straight away; others fade in over a skeleton.
+  const [loaded, setLoaded] = useState(priority);
 
   return (
     <div className={cn("relative aspect-[8/5] overflow-hidden rounded-lg bg-card ring-1 ring-border", !loaded && "skeleton", className)}>

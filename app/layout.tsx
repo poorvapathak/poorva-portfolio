@@ -36,6 +36,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${besley.variable} ${piazzolla.variable} ${martian.variable}`}
     >
       <body className="min-h-dvh">
+        <noscript>
+          <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
         <ThemeProvider>
           <a
             href="#main"
