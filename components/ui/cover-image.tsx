@@ -31,6 +31,10 @@ export function CoverImage({
         // SVG covers are already tiny and sharp; raster images go through the optimiser.
         unoptimized={src.endsWith(".svg")}
         onLoad={() => setLoaded(true)}
+        // If the image finished loading before hydration, onLoad never fires: check on mount.
+        ref={(img) => {
+          if (img?.complete && img.naturalWidth > 0) setLoaded(true);
+        }}
         className={cn("object-cover transition-opacity duration-500", loaded ? "opacity-100" : "opacity-0")}
       />
     </div>

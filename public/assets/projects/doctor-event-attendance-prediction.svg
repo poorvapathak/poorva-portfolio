@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#f5f3e6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#fffdf6"/>
+  <text x="48" y="64" font-size="26" font-weight="700" fill="#1a1a1a">Turnout depends on when you schedule it</text>
+  <text x="48" y="94" font-size="15" fill="#8a857c">Predicted attendance probability by time slot · Random Forest on shift patterns</text>
+
+  <!-- gridlines -->
+  <g stroke="#ece7da" stroke-width="1">
+    <line x1="120" y1="140" x2="740" y2="140"/>
+    <line x1="120" y1="220" x2="740" y2="220"/>
+    <line x1="120" y1="300" x2="740" y2="300"/>
+    <line x1="120" y1="380" x2="740" y2="380"/>
+  </g>
+  <g font-size="13" fill="#a39e94" text-anchor="end">
+    <text x="108" y="144">high</text>
+    <text x="108" y="384">low</text>
+  </g>
+
+  <!-- range lines + dots for each slot -->
+  <g stroke="#c9c4b8" stroke-width="3" stroke-linecap="round">
+    <line x1="170" y1="330" x2="170" y2="250"/>
+    <line x1="270" y1="300" x2="270" y2="210"/>
+    <line x1="370" y1="360" x2="370" y2="300"/>
+    <line x1="470" y1="250" x2="470" y2="150"/>
+    <line x1="570" y1="320" x2="570" y2="240"/>
+    <line x1="670" y1="370" x2="670" y2="320"/>
+  </g>
+  <g fill="#2b4a6b">
+    <circle cx="170" cy="290" r="9"/>
+    <circle cx="270" cy="255" r="9"/>
+    <circle cx="370" cy="330" r="9"/>
+    <circle cx="570" cy="280" r="9"/>
+    <circle cx="670" cy="345" r="9"/>
+  </g>
+  <circle cx="470" cy="200" r="12" fill="#cb6620"/>
+
+  <g font-size="14" fill="#4a463f" text-anchor="middle">
+    <text x="170" y="412">Mon AM</text>
+    <text x="270" y="412">Tue PM</text>
+    <text x="370" y="412">Wed AM</text>
+    <text x="470" y="412">Thu PM</text>
+    <text x="570" y="412">Fri AM</text>
+    <text x="670" y="412">Sat AM</text>
+  </g>
+  <path d="M486 190 C 530 170, 560 160, 600 158" fill="none" stroke="#8a857c" stroke-width="1"/>
+  <text x="606" y="162" font-size="14" fill="#cb6620" font-weight="700">best window</text>
+
+  <text x="48" y="476" font-size="12" fill="#a39e94">Illustrative cover · Doctor Event Attendance Prediction</text>
+</svg>
