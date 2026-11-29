@@ -2,51 +2,75 @@
   {
     "company": "Sciative Solutions",
     "companyNote": "The Pricing Company",
+    "website": "https://sciative.com",
     "role": "Jr. Product Analyst",
     "type": "Full-time",
     "start": "2026-08",
     "end": null,
     "location": "Mumbai",
-    "summary": "Pricing and competitive-intelligence data for e-commerce, from product matching to requirements and launch.",
-    "bullets": [
-      { "lead": "Product matching", "text": "Analysed matching errors and evaluated competitor matches to find gaps in the auto-matching logic; my recommendations helped reach about 97% matching accuracy." },
-      { "lead": "Feature launch", "text": "Took a new Data as a Service website feature from research to prototype to launch in 2 days with marketing, design and development." },
-      { "lead": "Data-delivery stats", "text": "Quantified data-delivery volumes from client-management dashboard data in Excel; the figures appear on Sciative's live DaaS page." },
-      { "lead": "Marketplace analysis", "text": "Analysed prices, discounts, offers and assortment across e-commerce platforms, and tracked sales on Flipkart, Amazon and Myntra." },
-      { "lead": "Requirements", "text": "Turned business and client needs into PRDs, BRDs, user stories, use cases and acceptance criteria; reviewed wireframes and ran functional QA." },
-      { "lead": "Research & SEO", "text": "Evaluated EAN/barcode data providers for fashion catalogues, and ran keyword research and blog optimisation using Google Analytics." }
+    "summary": "Pricing and competitive-intelligence data for e-commerce: product matching, marketplace analysis, automation and feature launches.",
+    "metrics": [
+      { "prefix": "~", "value": 97, "suffix": "%", "label": "product-matching accuracy" },
+      { "value": 205, "suffix": "B+", "label": "monthly data points quantified for the DaaS page" },
+      { "value": 281, "suffix": "K+", "label": "records a day through my Python pipeline" },
+      { "value": 2, "suffix": " days", "label": "from research to a live feature" }
     ],
-    "tags": ["Excel", "SQL", "Google Analytics", "PRD/BRD", "Functional QA", "SEO"]
+    "visual": "matching",
+    "bullets": [
+      { "lead": "Product matching", "text": "Analysed product-matching errors and audited competitor matches to find gaps in the auto-matching logic. My recommendations to the tech team helped reach ~97% matching accuracy, making product mapping reliable for the business team." },
+      { "lead": "Feature launch", "text": "Took a new Data as a Service website feature from research to prototype to launch in 2 days, working with marketing, design and development." },
+      { "lead": "Data-delivery stats", "text": "Quantified client data-delivery volumes from dashboard data in Excel: 205B+, 1.5B and 100M+ data points delivered monthly to leading e-grocery, tech-hardware and fashion clients. The figures are now live on Sciative's DaaS page." },
+      { "lead": "Festive-sale analysis", "text": "Ran a 19-day competitive analysis of consumer electronics across Amazon, Flipkart, Croma and Vijay Sales before, during and after a festive sale, comparing product-level prices, discounts, offers and availability." },
+      { "lead": "Automation pipeline", "text": "Built a Python pipeline that processes 76 Parquet files (~1.3 GB/day, 281K+ records) into an interactive HTML dashboard and CSV/JSON reports, with automated checkpoints and error logs for reliable reruns." },
+      { "lead": "Requirements & QA", "text": "Defined use cases and expected product behaviour from client requirements, reviewed wireframes, ran functional QA and worked with tech to close gaps." }
+    ],
+    "tags": ["Excel", "Python", "Parquet", "HTML dashboards", "Competitive analysis", "Functional QA"]
   },
   {
     "company": "Workik",
+    "companyNote": "AI coding IDE",
+    "website": "https://workik.com",
     "role": "Technical Product Analyst Intern",
     "type": "Internship",
     "start": "2026-04",
     "end": "2026-07",
-    "summary": "Product analytics on user journeys and feature adoption.",
-    "bullets": [
-      { "lead": "User journeys", "text": "Analysed product usage, journeys and feature adoption with PostHog event analytics." },
-      { "lead": "Issue tracing", "text": "Used SQL to investigate sessions and trace product issues, giving engineering reproducible findings." },
-      { "lead": "UX friction", "text": "Found rage clicks, broken flows and friction points that fed into product fixes." },
-      { "lead": "Dashboards", "text": "Built dashboards for product performance, feature adoption and usage, and monitored releases after fixes shipped." }
+    "summary": "Set up product analytics from scratch: tracking, funnels, churn analysis and the dashboards the whole company used.",
+    "metrics": [
+      { "value": 15, "suffix": "+", "label": "dashboards built from raw session data" },
+      { "value": 30, "suffix": "+", "label": "new events instrumented" },
+      { "prefix": "~", "value": 35, "suffix": "%", "label": "of drop-offs traced to the top churn driver" },
+      { "prefix": "~", "value": 40, "suffix": "%", "label": "faster issue diagnosis with SQL" }
     ],
-    "tags": ["PostHog", "SQL", "Dashboards", "Product analytics"]
+    "visual": "funnel",
+    "bullets": [
+      { "lead": "Analytics from zero", "text": "Set up PostHog as the company's first analytics user, turning raw, unstructured session data into 15+ clean dashboards that product, tech and leadership used for day-to-day decisions." },
+      { "lead": "Tracking plan", "text": "Defined a tracking plan and worked with engineering to instrument 30+ new events across signup, IDE and AI-assist flows, closing major gaps in funnel visibility." },
+      { "lead": "Conversion funnels", "text": "Built freemium-to-paid conversion funnels and ran root-cause analysis on drop-offs, pinpointing what stopped free users from upgrading and feeding fixes into onboarding and pricing." },
+      { "lead": "Usage insights", "text": "Analysed free-tier usage in the AI IDE (most-used languages, frequent coding errors, documentation and feature adoption) to help prioritise the roadmap." },
+      { "lead": "Churn driver", "text": "Identified AI context misunderstanding as the leading churn driver (~35% of drop-off sessions), backed by live session replays alongside UX friction like rage clicks and broken flows." },
+      { "lead": "Faster debugging", "text": "Wrote SQL queries to isolate exact user IDs and sessions, giving engineering reproducible cases and cutting issue-diagnosis time by ~40%." }
+    ],
+    "tags": ["PostHog", "SQL", "Funnel analysis", "Tracking plans", "Session replays", "Dashboards"]
   },
   {
     "company": "Analytica Soft Tech",
-    "role": "Product Engineering Intern — Full-Stack AI",
-    "type": "Internship",
+    "role": "Full-Stack AI Engineer, Founding Team",
     "start": "2026-01",
     "end": "2026-04",
-    "summary": "Built an AI-powered B2B sales-intelligence platform from the ground up.",
-    "bullets": [
-      { "lead": "End to end", "text": "Turned business requirements into product workflows and built them across frontend, backend and AI integration with React, FastAPI and SQL." },
-      { "lead": "Recommendations", "text": "Designed company-discovery and product-recommendation workflows, with LLM services behind them." },
-      { "lead": "Data quality", "text": "Built pipelines for data validation, cleansing and duplicate detection." },
-      { "lead": "Admin", "text": "Shipped a separate admin interface for operations and product management." }
+    "summary": "First developer on the founding team: took an AI-powered B2B sales-intelligence platform from product docs to a working MVP.",
+    "metrics": [
+      { "value": 1, "suffix": "st", "label": "developer on the founding team" },
+      { "value": 3, "label": "first clients landed with the MVP" }
     ],
-    "tags": ["React", "FastAPI", "SQL", "LLM", "Data pipelines"]
+    "visual": "pipeline",
+    "bullets": [
+      { "lead": "Docs to MVP", "text": "Took an AI-powered B2B sales-intelligence platform from product documentation to a working MVP, which helped the company land its first 3 clients." },
+      { "lead": "End to end", "text": "Built the entire first version with React, FastAPI and SQL, owning design, implementation, testing, deployment and maintenance, and giving the team a live product to demo and sell." },
+      { "lead": "Recommendations", "text": "Designed product-recommendation and company-discovery workflows that matched businesses with relevant prospects across industries, the core value pitched to clients." },
+      { "lead": "AI integration", "text": "Integrated LLM services to power recommendations and automate parts of the sales workflow that were previously manual." },
+      { "lead": "Data & admin", "text": "Built pipelines for validation, cleansing and duplicate detection, plus an admin interface that let the team manage data and products without developer help." }
+    ],
+    "tags": ["React", "FastAPI", "SQL", "LLMs", "Data pipelines"]
   },
   {
     "company": "Ozibook",
@@ -54,12 +78,21 @@
     "type": "Internship",
     "start": "2025-06",
     "end": "2025-09",
-    "summary": "Lead data, automation and campaign reporting.",
-    "bullets": [
-      { "lead": "Lead data", "text": "Collected, validated and cleaned 1,000+ LinkedIn profiles with Python automation for outreach campaigns." },
-      { "lead": "Automation", "text": "Automated lead-management workflows with n8n and Pabbly." },
-      { "lead": "Reporting", "text": "Built Excel and Google Sheets dashboards to track campaign KPIs with the marketing team." }
+    "summary": "Lead data, automation and campaign analytics for the outreach team.",
+    "metrics": [
+      { "value": 5000, "suffix": "+", "label": "leads in the database I maintained" },
+      { "prefix": "~", "value": 70, "suffix": "%", "label": "less manual research time" },
+      { "value": 10, "suffix": "+ hrs", "label": "saved every week with automation" },
+      { "prefix": "~", "value": 25, "suffix": "%", "label": "lift in reply rates" }
     ],
-    "tags": ["Python", "n8n", "Pabbly", "Excel"]
+    "visual": "dashboard",
+    "bullets": [
+      { "lead": "Lead extractor", "text": "Built a LinkedIn lead extractor in Python on the Google Custom Search API, sourcing up to 1,000 profiles a day from public search results without scraping LinkedIn, and replacing manual prospect research." },
+      { "lead": "Lead database", "text": "Built and maintained the team's central database of 5,000+ leads, cleaning, deduplicating and validating records to cut manual research time by ~70%." },
+      { "lead": "Automation", "text": "Automated lead-management workflows with n8n and Pabbly, saving the team 10+ hours a week of repetitive work while staying within platform policies." },
+      { "lead": "Dashboards", "text": "Built Excel and Google Sheets dashboards tracking campaign KPIs such as reply, open and conversion rates, giving marketing a single view of what was working." },
+      { "lead": "Campaign insights", "text": "Surfaced patterns in lead and campaign data (best-responding industries, roles and send times) that helped refocus outreach and lift reply rates by ~25%." }
+    ],
+    "tags": ["Python", "Google Custom Search API", "n8n", "Pabbly", "Excel", "Google Sheets"]
   }
 ]

@@ -14,6 +14,17 @@ to change text, add a project or swap a picture.
 | `certifications.json` | Certificates |
 | `leadership.json` | Leadership and volunteering |
 
+## Experience cards
+
+Each job in `experience.json` becomes a card that opens on click. Besides `role`, dates, `summary`, `bullets` and
+`tags`, a job can have:
+
+- `website`: the company's site; the company name links to it (opens in a new tab). Leave it out for no link.
+- `metrics`: up to 4 headline numbers shown as animated count-up cards, e.g.
+  `{ "prefix": "~", "value": 97, "suffix": "%", "label": "product-matching accuracy" }`.
+- `visual`: one small animated illustration: `"matching"`, `"funnel"`, `"pipeline"` or `"dashboard"`.
+- `type`: `"Full-time"`, `"Internship"`, `"Part-time"` or `"Contract"`; optional.
+
 ## Add a project
 
 1. Put a cover image in `public/assets/projects/` (PNG, JPG, WebP or SVG; about 1600×1000 works well).

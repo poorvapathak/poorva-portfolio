@@ -6,8 +6,9 @@
 
 *I turn messy data into product decisions.*
 
-<!-- LIVE_URL: replace with the Vercel link once deployed -->
-**Live site:** _coming soon_ &nbsp;·&nbsp;
+### 🌐 [poorva-pathak-portfolio.vercel.app](https://poorva-pathak-portfolio.vercel.app/)
+
+[Live site](https://poorva-pathak-portfolio.vercel.app/) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/poorva-pathak/) &nbsp;·&nbsp;
 [GitHub](https://github.com/poorvapathak) &nbsp;·&nbsp;
 [Email](mailto:pathakpoorva16@gmail.com) &nbsp;·&nbsp;
@@ -34,20 +35,32 @@ I'm looking for **Data Analyst** and **Product Analyst** roles.
 | | |
 |---|---|
 | **~97%** | product-matching accuracy reached at Sciative, helped by my recommendations |
-| **2 days** | to take a new website feature from research to launch |
-| **93.5%** | accuracy in my peer-reviewed RAG research paper |
-| **8.53** | CGPA, B.E. Artificial Intelligence & Data Science |
+| **15+** | PostHog dashboards built from scratch at Workik, used by product, tech and leadership |
+| **3** | first clients landed with the MVP I built as Analytica's first developer |
+| **~25%** | lift in outreach reply rates from my campaign analysis at Ozibook |
+| **93.5%** | accuracy in my peer-reviewed RAG research paper (ICTEAH 2026) |
 
 ## Experience
 
-| Role | Company | When |
-|---|---|---|
-| Jr. Product Analyst | Sciative Solutions | Aug 2026 – present |
-| Technical Product Analyst Intern | Workik | Apr – Jul 2026 |
-| Product Engineering Intern (Full-Stack AI) | Analytica Soft Tech | Jan – Apr 2026 |
-| Data Analyst Intern | Ozibook | Jun – Sep 2025 |
+**Jr. Product Analyst · [Sciative Solutions](https://sciative.com)** · Aug 2026 – present
+- Audited product-matching errors; my recommendations helped reach **~97% matching accuracy**
+- Took a Data as a Service website feature from research to launch in **2 days**
+- Quantified **205B+, 1.5B and 100M+** monthly data points delivered to clients, now live on Sciative's DaaS page
+- Built a Python pipeline over **76 Parquet files (~1.3 GB/day, 281K+ records)** with an HTML dashboard and reports
+- Ran a **19-day festive-sale** price and discount analysis across Amazon, Flipkart, Croma and Vijay Sales
 
-The full story, with what I did and what came of it, is on the site and in the resume.
+**Technical Product Analyst Intern · [Workik](https://workik.com)** · Apr – Jul 2026
+- Set up PostHog from scratch and built **15+ dashboards**; instrumented **30+ events**
+- Built freemium-to-paid funnels and found the top churn driver (**~35%** of drop-off sessions)
+- Cut issue-diagnosis time by **~40%** with SQL that isolated exact users and sessions
+
+**Full-Stack AI Engineer, Founding Team · Analytica Soft Tech** · Jan – Apr 2026
+- First developer: took an AI sales-intelligence platform from docs to an MVP that helped land the **first 3 clients**
+- Built it end to end with React, FastAPI, SQL and LLM services, plus data-quality pipelines and an admin interface
+
+**Data Analyst Intern · Ozibook** · Jun – Sep 2025
+- Built a lead extractor sourcing up to **1,000 profiles/day** and a central database of **5,000+ leads** (~70% less manual research)
+- Automated workflows with n8n and Pabbly, saving **10+ hours a week**; campaign insights lifted reply rates **~25%**
 
 ## Selected projects
 
@@ -61,11 +74,12 @@ The full story, with what I did and what came of it, is on the site and in the r
 
 ## Toolkit
 
-- **Analysis & BI:** SQL, Python (Pandas, NumPy), Advanced Excel, Power BI, Google Sheets, EDA, statistical analysis, KPI reporting
-- **Product analytics:** PostHog, Google Analytics, user journeys, funnels, feature adoption, friction analysis
-- **Product & business:** PRDs, BRDs, user stories, acceptance criteria, functional QA, UAT, competitive analysis
-- **Data:** MySQL, PostgreSQL, MongoDB, data pipelines, validation and de-duplication
-- **ML & AI:** Scikit-learn, Random Forest, NLP, RAG, LLM integration
+- **Languages:** Python, SQL, JavaScript, Java
+- **Data analytics:** Advanced Excel, Power BI, Pandas, NumPy, EDA, data cleaning, visualisation, ETL, statistical analysis, dashboarding, KPI reporting
+- **Product analysis:** A/B and hypothesis testing, funnel, cohort and retention analysis, root cause analysis, user journeys, feature adoption, product metrics (DAU/MAU, conversion, churn), competitive benchmarking, functional QA
+- **Databases:** MySQL, PostgreSQL, MongoDB
+- **AI & ML:** supervised and unsupervised ML, Scikit-learn, NLP, RAG
+- **Tools:** PostHog, Google Analytics, n8n, Pabbly, Selenium, Git, Figma, Docker, Jenkins
 
 ---
 
@@ -75,8 +89,8 @@ A fast, accessible personal site with a warm editorial look and a small interact
 
 **What's on it**
 
-- **Home:** hero with a cursor-reactive 3D scene, about, experience timeline, selected work, toolkit, publication,
-  leadership and contact
+- **Home:** hero with a cursor-reactive 3D scene, about, expandable experience cards with count-up KPI numbers and
+  a small animated illustration per role, selected work, toolkit, publication, leadership and contact
 - **`/projects/<slug>`:** a page for every project, generated from JSON
 - **`/resume`:** the resume on the web, plus a PDF download
 - A custom 404 page, sitemap, `robots.txt`, favicon and social-share images for every page
@@ -134,8 +148,9 @@ tests/               content tests (Vitest)
 
 ## Deploy
 
-Import the GitHub repo on [Vercel](https://vercel.com/new). No settings are needed. Then put the final URL in
-`content/profile.json` → `seo.siteUrl` and in the **Live site** link at the top of this README.
+Deployed on [Vercel](https://vercel.com) at **[poorva-pathak-portfolio.vercel.app](https://poorva-pathak-portfolio.vercel.app/)**.
+Pushes to `main` go live automatically. If the address changes, update `content/profile.json` → `seo.siteUrl`
+(used by the sitemap and social previews) and the links at the top of this README.
 
 ---
 
