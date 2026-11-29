@@ -11,8 +11,9 @@ function canRun3D() {
   const nav = navigator as Navigator & { connection?: { saveData?: boolean } };
   if (nav.connection?.saveData) return false;
   try {
-    const canvas = document.createElement("canvas");
-    return !!canvas.getContext("webgl2");
+    const gl = document.createElement("canvas").getContext("webgl2");
+    gl?.getExtension("WEBGL_lose_context")?.loseContext(); // free the probe context straight away
+    return !!gl;
   } catch {
     return false;
   }
@@ -42,7 +43,11 @@ export function HeroBackdrop() {
     if (!el) return;
     const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
     observer.observe(el);
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      // Next keeps a visited page alive but hidden; stop rendering until it is shown again.
+      setVisible(false);
+    };
   }, []);
 
   return (

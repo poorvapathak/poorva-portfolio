@@ -28,7 +28,8 @@ export function CoverImage({
         alt={alt}
         fill
         sizes={sizes}
-        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
         // SVG covers are already tiny and sharp; raster images go through the optimiser.
         unoptimized={src.endsWith(".svg")}
         onLoad={() => setLoaded(true)}

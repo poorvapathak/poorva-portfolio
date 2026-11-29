@@ -17,7 +17,7 @@ type Props = {
  * It tilts slightly toward the pointer and sinks when pressed.
  */
 export function Button3D({ href, children, variant = "primary", download, className }: Props) {
-  const ref = useRef<HTMLSpanElement>(null);
+  const ref = useRef<HTMLAnchorElement>(null);
 
   const onMove = (e: PointerEvent) => {
     const el = ref.current;
@@ -40,6 +40,7 @@ export function Button3D({ href, children, variant = "primary", download, classN
     </>
   );
   const shared = {
+    ref,
     className: cn("btn-3d", `btn-3d--${variant}`, className),
     onPointerMove: onMove,
     onPointerLeave: onLeave,
@@ -55,17 +56,13 @@ export function Button3D({ href, children, variant = "primary", download, classN
         rel={external ? "noopener noreferrer" : undefined}
         {...shared}
       >
-        <span ref={ref} className="contents">
-          {inner}
-        </span>
+        {inner}
       </a>
     );
   }
   return (
     <Link href={href} {...shared}>
-      <span ref={ref} className="contents">
-        {inner}
-      </span>
+      {inner}
     </Link>
   );
 }

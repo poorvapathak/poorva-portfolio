@@ -48,6 +48,7 @@ export function Navbar({ name }: { name: string }) {
             showBrand ? "opacity-100" : "pointer-events-none opacity-0",
           )}
           tabIndex={showBrand ? 0 : -1}
+          aria-hidden={!showBrand}
         >
           {name}
         </Link>

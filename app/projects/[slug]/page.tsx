@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { Button3D } from "@/components/ui/button-3d";
 import { CoverImage } from "@/components/ui/cover-image";
 import { GithubIcon } from "@/components/ui/icons";
-import { getProject, projects } from "@/lib/content";
+import { getProject, profile, projects } from "@/lib/content";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -20,7 +20,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: project.title,
     description: project.summary,
-    openGraph: { title: project.title, description: project.summary, images: [project.image.src] },
+    // A page's openGraph replaces the root one, so repeat the shared fields. The covers are SVG,
+    // which social sites don't render, so previews use the site-wide PNG card.
+    openGraph: {
+      type: "article",
+      siteName: profile.name,
+      url: `/projects/${project.slug}`,
+      title: project.title,
+      description: project.summary,
+      images: ["/opengraph-image"],
+    },
   };
 }
 

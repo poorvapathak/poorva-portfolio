@@ -13,7 +13,8 @@ export function Avatar({ profile }: { profile: Profile }) {
           src={profile.photo.src}
           alt={profile.photo.alt}
           fill
-          priority
+          loading="eager"
+          fetchPriority="high"
           sizes="(min-width: 1024px) 16rem, 14rem"
           className="object-cover"
         />
