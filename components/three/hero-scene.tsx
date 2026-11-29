@@ -1,7 +1,7 @@
 "use client";
 
 import { Float, RoundedBox } from "@react-three/drei";
-import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Canvas, useFrame, useThree, type RootState } from "@react-three/fiber";
 import { useTheme } from "next-themes";
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
@@ -202,6 +202,14 @@ export default function HeroScene({ active }: { active: boolean }) {
   const wrapper = useRef<HTMLDivElement>(null);
   const pointer = useRef<Pointer>({ x: 0.7, y: 0.6, energy: 0, movedAt: 0 });
   const [showChart, setShowChart] = useState(false);
+  const root = useRef<RootState | null>(null);
+
+  // Start/stop the render loop directly. R3F applies the frameloop prop in a layout effect, and those
+  // don't run while Next keeps this page alive but hidden, so the cleanup below is what actually stops it.
+  useEffect(() => {
+    root.current?.setFrameloop(active ? "always" : "never");
+    return () => root.current?.setFrameloop("never");
+  }, [active]);
 
   // The canvas ignores pointer events (so text stays selectable); track the pointer on the window.
   useEffect(() => {
@@ -239,6 +247,9 @@ export default function HeroScene({ active }: { active: boolean }) {
         dpr={[1, 1.5]}
         camera={{ position: [0, 0, 8], fov: 40 }}
         gl={{ antialias: true, alpha: true, powerPreference: "low-power" }}
+        onCreated={(state) => {
+          root.current = state;
+        }}
       >
         <ambientLight intensity={0.9} />
         <directionalLight position={[3, 5, 4]} intensity={1.6} />
