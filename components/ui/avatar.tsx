@@ -10,7 +10,7 @@ import type { Profile } from "@/lib/content";
  * Mobile is the base value; sm = 640px+ screens, md = 768px+, lg = laptop/desktop (1024px+).
  * Edit the numbers inside w-[...] and save: the page updates by itself.
  */
-const SIZE = "w-[210px] sm:w-[240px] md:w-[260px] lg:w-[300px]";
+const SIZE = "w-[200px] sm:w-[240px] md:w-[260px] lg:w-[300px]";
 
 export function Avatar({ profile }: { profile: Profile }) {
   return (
