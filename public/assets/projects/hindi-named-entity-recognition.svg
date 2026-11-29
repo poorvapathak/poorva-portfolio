@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#fffdf6"/>
+  <text x="48" y="64" font-size="26" font-weight="700" fill="#1a1a1a">Finding people, places and organisations in Hindi</text>
+  <text x="48" y="94" font-size="15" fill="#8a857c">HMM + Viterbi decoding picks the most likely tag for every word</text>
+
+  <g font-family="'Nirmala UI', 'Noto Sans Devanagari', 'Mangal', sans-serif" font-size="30" text-anchor="middle">
+    <rect x="48" y="160" width="190" height="64" rx="10" fill="#fbe7d9" stroke="#cb6620"/>
+    <text x="143" y="203" fill="#1a1a1a">सचिन तेंदुलकर</text>
+    <text x="252" y="203" fill="#4a463f">ने</text>
+    <rect x="276" y="160" width="120" height="64" rx="10" fill="#dde6f0" stroke="#2b4a6b"/>
+    <text x="336" y="203" fill="#1a1a1a">मुंबई</text>
+    <text x="420" y="203" fill="#4a463f">में</text>
+    <rect x="448" y="160" width="120" height="64" rx="10" fill="#e8e8d6" stroke="#626838"/>
+    <text x="508" y="203" fill="#1a1a1a">इसरो</text>
+    <text x="586" y="203" fill="#4a463f">से</text>
+    <text x="676" y="203" fill="#4a463f">मुलाकात की</text>
+  </g>
+
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <text x="143" y="250" fill="#cb6620">B-PER  I-PER</text>
+    <text x="336" y="250" fill="#2b4a6b">B-LOC</text>
+    <text x="508" y="250" fill="#626838">B-ORG</text>
+    <g fill="#a39e94" font-weight="400"><text x="252" y="250">O</text><text x="420" y="250">O</text><text x="586" y="250">O</text><text x="676" y="250">O  O</text></g>
+  </g>
+
+  <!-- tiny viterbi lattice -->
+  <g stroke="#e3ddd0" stroke-width="1.2">
+    <path d="M120 320 L260 300 M120 320 L260 360 M120 380 L260 300 M120 380 L260 360 M260 300 L400 320 M260 360 L400 320 M260 300 L400 380 M260 360 L400 380 M400 320 L540 300 M400 380 L540 300 M400 320 L540 360 M400 380 L540 360"/>
+  </g>
+  <path d="M120 320 L260 360 L400 320 L540 300" fill="none" stroke="#cb6620" stroke-width="3"/>
+  <g fill="#c9c4b8"><circle cx="120" cy="380" r="7"/><circle cx="260" cy="300" r="7"/><circle cx="400" cy="380" r="7"/><circle cx="540" cy="360" r="7"/></g>
+  <g fill="#cb6620"><circle cx="120" cy="320" r="8"/><circle cx="260" cy="360" r="8"/><circle cx="400" cy="320" r="8"/><circle cx="540" cy="300" r="8"/></g>
+  <text x="572" y="326" font-size="14" fill="#4a463f">most likely tag path</text>
+  <text x="572" y="346" font-size="13" fill="#8a857c">trained on WikiANN (Hindi)</text>
+
+  <text x="48" y="476" font-size="12" fill="#a39e94">Illustrative cover · Named Entity Recognition for Hindi</text>
+</svg>

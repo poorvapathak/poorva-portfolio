@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="800" height="500" fill="#fffdf6"/>
+  <text x="48" y="64" font-size="26" font-weight="700" fill="#1a1a1a">From a job title and a city to a lead list</text>
+  <text x="48" y="94" font-size="15" fill="#8a857c">Search → retrieve → parse → export, in one Python run</text>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10z" fill="#8a857c"/>
+    </marker>
+  </defs>
+
+  <g font-size="14" text-anchor="middle">
+    <rect x="48" y="140" width="150" height="70" rx="10" fill="#f3efe3" stroke="#d9d3c4"/>
+    <text x="123" y="170" fill="#1a1a1a" font-weight="600">Job title + city</text>
+    <text x="123" y="192" fill="#8a857c" font-size="12">"data analyst" · Pune</text>
+
+    <rect x="238" y="140" width="150" height="70" rx="10" fill="#f3efe3" stroke="#d9d3c4"/>
+    <text x="313" y="170" fill="#1a1a1a" font-weight="600">Search query</text>
+    <text x="313" y="192" fill="#8a857c" font-size="12">site:linkedin.com/in</text>
+
+    <rect x="428" y="140" width="150" height="70" rx="10" fill="#2b4a6b"/>
+    <text x="503" y="170" fill="#fffdf6" font-weight="600">Google CSE API</text>
+    <text x="503" y="192" fill="#c9d6e4" font-size="12">public results</text>
+
+    <rect x="618" y="140" width="134" height="70" rx="10" fill="#cb6620"/>
+    <text x="685" y="170" fill="#fffdf6" font-weight="600">Parse + CSV</text>
+    <text x="685" y="192" fill="#fde4d2" font-size="12">regex, pandas</text>
+  </g>
+  <g stroke="#8a857c" stroke-width="1.5" marker-end="url(#arr)">
+    <line x1="200" y1="175" x2="234" y2="175"/>
+    <line x1="390" y1="175" x2="424" y2="175"/>
+    <line x1="580" y1="175" x2="614" y2="175"/>
+  </g>
+
+  <!-- output table -->
+  <g font-size="13">
+    <rect x="236" y="250" width="516" height="190" rx="8" fill="#ffffff" stroke="#e3ddd0"/>
+    <rect x="236" y="250" width="516" height="36" rx="8" fill="#f3efe3"/>
+    <text x="256" y="273" fill="#4a463f" font-weight="700">name</text>
+    <text x="420" y="273" fill="#4a463f" font-weight="700">role</text>
+    <text x="600" y="273" fill="#4a463f" font-weight="700">company</text>
+    <g fill="#c9c4b8">
+      <rect x="256" y="304" width="110" height="10" rx="5"/><rect x="420" y="304" width="120" height="10" rx="5"/><rect x="600" y="304" width="90" height="10" rx="5"/>
+      <rect x="256" y="338" width="90" height="10" rx="5"/><rect x="420" y="338" width="140" height="10" rx="5"/><rect x="600" y="338" width="110" height="10" rx="5"/>
+      <rect x="256" y="372" width="120" height="10" rx="5"/><rect x="420" y="372" width="100" height="10" rx="5"/><rect x="600" y="372" width="80" height="10" rx="5"/>
+      <rect x="256" y="406" width="100" height="10" rx="5"/><rect x="420" y="406" width="130" height="10" rx="5"/><rect x="600" y="406" width="100" height="10" rx="5"/>
+    </g>
+  </g>
+  <path d="M685 212 C 700 230, 700 240, 690 248" fill="none" stroke="#8a857c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="48" y="300" font-size="14" fill="#4a463f">leads.csv</text>
+  <text x="48" y="322" font-size="13" fill="#8a857c">deduplicated,</text>
+  <text x="48" y="340" font-size="13" fill="#8a857c">ready to review</text>
+
+  <text x="48" y="476" font-size="12" fill="#a39e94">Illustrative cover · Google CSE LinkedIn Lead Extractor</text>
+</svg>
