@@ -46,3 +46,6 @@ next-env.d.ts
 /Poorva_Pathak_Resume 2026.pdf
 /PORTFOLIO_CONTEXT.md
 /PORTFOLIO_DESIGN_SPEC.md
+
+# local tooling
+/.claude/
