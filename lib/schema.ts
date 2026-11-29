@@ -49,15 +49,29 @@ export const projectSchema = z.object({
   highlights: z.array(z.string()).default([]),
 });
 
+/** A headline number shown as an animated KPI card, e.g. { prefix: "~", value: 97, suffix: "%" }. */
+const metricSchema = z.object({
+  value: z.number().nonnegative(),
+  decimals: z.number().int().min(0).max(2).default(0),
+  prefix: z.string().default(""),
+  suffix: z.string().default(""),
+  label: z.string().min(1),
+});
+
 export const experienceSchema = z.object({
   company: z.string(),
   companyNote: z.string().optional(),
+  /** The company's own website; the company name links to it. */
+  website: url.optional(),
   role: z.string(),
-  type: z.enum(["Full-time", "Internship", "Part-time", "Contract"]),
+  type: z.enum(["Full-time", "Internship", "Part-time", "Contract"]).optional(),
   start: month,
   end: month.nullable(),
   location: z.string().optional(),
   summary: z.string(),
+  metrics: z.array(metricSchema).max(4).default([]),
+  /** Which small animated illustration sits beside the role's details. */
+  visual: z.enum(["matching", "funnel", "pipeline", "dashboard"]).optional(),
   bullets: z.array(z.object({ lead: z.string(), text: z.string() })).min(1),
   tags: z.array(z.string()).default([]),
 });

@@ -1,10 +1,9 @@
 [
-  { "group": "Languages", "items": ["Python", "SQL", "JavaScript", "TypeScript", "Dart", "C", "Java"] },
-  { "group": "Data & BI", "items": ["Advanced Excel", "Power BI", "Google Sheets", "Pandas", "NumPy", "EDA", "Data cleaning", "Matplotlib", "Seaborn", "Statistical analysis", "KPI reporting"] },
-  { "group": "Data engineering", "items": ["MySQL", "PostgreSQL", "MongoDB", "Data pipelines", "Data validation", "Duplicate detection", "REST APIs", "JSON"] },
-  { "group": "Product analytics", "items": ["PostHog", "Google Analytics", "User journeys", "Feature adoption", "Funnel & friction analysis"] },
-  { "group": "Product & business", "items": ["Requirements", "PRD", "BRD", "User stories", "Use cases", "Acceptance criteria", "Functional QA", "UAT", "Competitive analysis", "Stakeholder management"] },
-  { "group": "AI & ML", "items": ["Scikit-learn", "Random Forest", "NLP", "NER", "RAG", "LLM integration", "Recommendation systems"] },
-  { "group": "Build", "items": ["React", "FastAPI", "Node.js", "Flutter", "Firebase", "Supabase", "SQLAlchemy"] },
-  { "group": "Tools", "items": ["Git", "GitHub", "Figma", "n8n", "Pabbly", "Selenium", "Docker", "Jenkins"] }
+  { "group": "Languages", "items": ["Python", "SQL", "JavaScript", "Java"] },
+  { "group": "Data analytics", "items": ["Advanced Excel", "Power BI", "Pandas", "NumPy", "Exploratory data analysis", "Data cleaning", "Data visualisation", "ETL", "Statistical analysis", "Dashboarding", "KPI reporting"] },
+  { "group": "Product analysis", "items": ["Product analytics", "A/B testing", "Hypothesis testing", "Funnel analysis", "Cohort & retention analysis", "Root cause analysis", "User journey analysis", "Feature adoption", "Product metrics (DAU/MAU, conversion, churn)", "Requirement analysis", "Competitive benchmarking", "Functional QA"] },
+  { "group": "Databases", "items": ["MySQL", "PostgreSQL", "MongoDB"] },
+  { "group": "AI & ML", "items": ["Machine learning (supervised & unsupervised)", "Scikit-learn", "NLP", "RAG"] },
+  { "group": "Development", "items": ["HTML", "Tailwind CSS", "React", "FastAPI", "Firebase", "REST APIs"] },
+  { "group": "Tools", "items": ["PostHog", "Google Analytics", "n8n", "Pabbly", "Selenium", "Git", "GitHub", "Figma", "Canva", "Jenkins", "Docker", "Antigravity"] }
 ]

@@ -294,6 +294,187 @@ h4,
   }
 }
 
+/* ───────────────────────── Experience visuals ─────────────────────────
+   Base styles are the finished state; keyframes animate *towards* it, so with motion off everything simply shows. */
+.kpi-card {
+  animation: kpi-float 5s ease-in-out infinite;
+}
+@keyframes kpi-float {
+  50% {
+    transform: translateY(-4px);
+  }
+}
+.xv * {
+  transform-box: fill-box;
+}
+.xv-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  animation: xv-draw 6s ease-in-out infinite;
+}
+@keyframes xv-draw {
+  0% {
+    stroke-dashoffset: 1;
+  }
+  25%,
+  88% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+.xv-pop {
+  transform-origin: center;
+  animation: xv-pop 6s ease-out infinite;
+}
+@keyframes xv-pop {
+  0%,
+  18% {
+    transform: scale(0);
+  }
+  26% {
+    transform: scale(1.18);
+  }
+  32%,
+  88% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+.xv-grow {
+  transform-origin: left center;
+  transform: scaleX(0.97);
+  animation: xv-grow 6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+}
+@keyframes xv-grow {
+  0% {
+    transform: scaleX(0);
+  }
+  55%,
+  92% {
+    transform: scaleX(0.97);
+  }
+  100% {
+    transform: scaleX(0.97);
+    opacity: 0.4;
+  }
+}
+.xv-bar {
+  transform-origin: left center;
+  animation: xv-bar 5s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+}
+@keyframes xv-bar {
+  0% {
+    transform: scaleX(0);
+  }
+  30%,
+  90% {
+    transform: scaleX(1);
+  }
+}
+.xv-stream {
+  opacity: 0;
+  animation: xv-stream 2.4s linear infinite;
+}
+@keyframes xv-stream {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  15%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(215px);
+    opacity: 0;
+  }
+}
+.xv-ping {
+  transform-origin: center;
+  animation: xv-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes xv-ping {
+  75%,
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+.xv-travel {
+  opacity: 0;
+  animation: xv-travel 4s linear infinite;
+}
+@keyframes xv-travel {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  8%,
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(276px);
+    opacity: 0;
+  }
+}
+.xv-ring {
+  transform-origin: center;
+  opacity: 0;
+  animation: xv-ring 4s ease-out infinite;
+}
+@keyframes xv-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  40%,
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+.xv-bob {
+  transform-origin: center bottom;
+  animation: xv-bob 2.4s ease-in-out infinite alternate;
+}
+@keyframes xv-bob {
+  to {
+    transform: scaleY(0.62);
+  }
+}
+.xv-float {
+  animation: xv-float 4s ease-in-out infinite;
+}
+@keyframes xv-float {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+/* Collapsed roles keep their markup (for search engines) but stop animating. */
+.xp[data-open="false"] .xv *,
+.xp[data-open="false"] .kpi-card {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xv *,
+  .kpi-card {
+    animation: none !important;
+  }
+  .xv-stream,
+  .xv-travel,
+  .xv-ring {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
