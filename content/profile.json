@@ -6,7 +6,7 @@
   "location": "Mumbai, India",
   "email": "pathakpoorva16@gmail.com",
   "availability": "Open to Data Analyst, Product Analyst and junior Data Science roles",
-  "photo": null,
+  "photo": { "src": "/assets/profile/poorva-pathak.jpg", "alt": "Poorva Pathak, smiling, in a lavender shirt" },
   "resume": {
     "file": "/resume/Poorva_Pathak_Resume.pdf",
     "downloadName": "Poorva_Pathak_Resume.pdf"
