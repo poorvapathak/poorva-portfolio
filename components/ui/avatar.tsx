@@ -5,9 +5,18 @@ import type { Profile } from "@/lib/content";
  * Her photo if profile.json has one, otherwise an animated placeholder:
  * initials on paper with small "data points" orbiting around them.
  */
+/*
+ * PHOTO SIZE: width of the round frame in pixels, per screen size.
+ * Mobile is the base value; sm = 640px+ screens, md = 768px+, lg = laptop/desktop (1024px+).
+ * Edit the numbers inside w-[...] and save: the page updates by itself.
+ */
+const SIZE = "w-[210px] sm:w-[240px] md:w-[260px] lg:w-[300px]";
+
 export function Avatar({ profile }: { profile: Profile }) {
   return (
-    <div className="relative aspect-square w-44 overflow-hidden rounded-full bg-card shadow-[0_20px_50px_-20px_oklch(var(--shadow-color)/0.5)] ring-1 ring-border sm:w-52 md:w-56 lg:w-64">
+    <div
+      className={`relative aspect-square ${SIZE} overflow-hidden rounded-full bg-card shadow-[0_20px_50px_-20px_oklch(var(--shadow-color)/0.5)] ring-1 ring-border`}
+    >
       {profile.photo ? (
         <Image
           src={profile.photo.src}
@@ -15,7 +24,7 @@ export function Avatar({ profile }: { profile: Profile }) {
           fill
           loading="eager"
           fetchPriority="high"
-          sizes="(min-width: 1024px) 16rem, 14rem"
+          sizes="(min-width: 1024px) 320px, 260px"
           className="object-cover"
         />
       ) : (
