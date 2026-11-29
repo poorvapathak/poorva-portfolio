@@ -1,0 +1,65 @@
+[
+  {
+    "company": "Sciative Solutions",
+    "companyNote": "The Pricing Company",
+    "role": "Jr. Product Analyst",
+    "type": "Full-time",
+    "start": "2026-08",
+    "end": null,
+    "location": "Mumbai",
+    "summary": "Pricing and competitive-intelligence data for e-commerce, from product matching to requirements and launch.",
+    "bullets": [
+      { "lead": "Product matching", "text": "Analysed matching errors and evaluated competitor matches to find gaps in the auto-matching logic; my recommendations helped reach about 97% matching accuracy." },
+      { "lead": "Feature launch", "text": "Took a new Data as a Service website feature from research to prototype to launch in 2 days with marketing, design and development." },
+      { "lead": "Data-delivery stats", "text": "Quantified data-delivery volumes from client-management dashboard data in Excel; the figures appear on Sciative's live DaaS page." },
+      { "lead": "Marketplace analysis", "text": "Analysed prices, discounts, offers and assortment across e-commerce platforms, and tracked sales on Flipkart, Amazon and Myntra." },
+      { "lead": "Requirements", "text": "Turned business and client needs into PRDs, BRDs, user stories, use cases and acceptance criteria; reviewed wireframes and ran functional QA." },
+      { "lead": "Research & SEO", "text": "Evaluated EAN/barcode data providers for fashion catalogues, and ran keyword research and blog optimisation using Google Analytics." }
+    ],
+    "tags": ["Excel", "SQL", "Google Analytics", "PRD/BRD", "Functional QA", "SEO"]
+  },
+  {
+    "company": "Workik",
+    "role": "Technical Product Analyst Intern",
+    "type": "Internship",
+    "start": "2026-04",
+    "end": "2026-07",
+    "summary": "Product analytics on user journeys and feature adoption.",
+    "bullets": [
+      { "lead": "User journeys", "text": "Analysed product usage, journeys and feature adoption with PostHog event analytics." },
+      { "lead": "Issue tracing", "text": "Used SQL to investigate sessions and trace product issues, giving engineering reproducible findings." },
+      { "lead": "UX friction", "text": "Found rage clicks, broken flows and friction points that fed into product fixes." },
+      { "lead": "Dashboards", "text": "Built dashboards for product performance, feature adoption and usage, and monitored releases after fixes shipped." }
+    ],
+    "tags": ["PostHog", "SQL", "Dashboards", "Product analytics"]
+  },
+  {
+    "company": "Analytica Soft Tech",
+    "role": "Product Engineering Intern — Full-Stack AI",
+    "type": "Internship",
+    "start": "2026-01",
+    "end": "2026-04",
+    "summary": "Built an AI-powered B2B sales-intelligence platform from the ground up.",
+    "bullets": [
+      { "lead": "End to end", "text": "Turned business requirements into product workflows and built them across frontend, backend and AI integration with React, FastAPI and SQL." },
+      { "lead": "Recommendations", "text": "Designed company-discovery and product-recommendation workflows, with LLM services behind them." },
+      { "lead": "Data quality", "text": "Built pipelines for data validation, cleansing and duplicate detection." },
+      { "lead": "Admin", "text": "Shipped a separate admin interface for operations and product management." }
+    ],
+    "tags": ["React", "FastAPI", "SQL", "LLM", "Data pipelines"]
+  },
+  {
+    "company": "Ozibook",
+    "role": "Data Analyst Intern",
+    "type": "Internship",
+    "start": "2025-06",
+    "end": "2025-09",
+    "summary": "Lead data, automation and campaign reporting.",
+    "bullets": [
+      { "lead": "Lead data", "text": "Collected, validated and cleaned 1,000+ LinkedIn profiles with Python automation for outreach campaigns." },
+      { "lead": "Automation", "text": "Automated lead-management workflows with n8n and Pabbly." },
+      { "lead": "Reporting", "text": "Built Excel and Google Sheets dashboards to track campaign KPIs with the marketing team." }
+    ],
+    "tags": ["Python", "n8n", "Pabbly", "Excel"]
+  }
+]

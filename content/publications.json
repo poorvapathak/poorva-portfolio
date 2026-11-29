@@ -1,0 +1,14 @@
+[
+  {
+    "title": "RAG vs Retrieval Methods for Automated Medical Coding",
+    "venue": "3rd International Conference on Technologies for Energy, Agriculture and Healthcare",
+    "venueShort": "ICTEAH",
+    "year": 2026,
+    "status": "Peer-reviewed",
+    "url": null,
+    "highlights": [
+      "Compared RAG, graph-database and fuzzy retrieval on 70K+ medical codes across several LLMs.",
+      "RAG reached 93.5% accuracy and a 91.5% F1-score, ahead of the traditional retrieval baselines."
+    ]
+  }
+]

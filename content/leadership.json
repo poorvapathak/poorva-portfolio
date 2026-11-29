@@ -1,0 +1,35 @@
+[
+  {
+    "org": "AI CoLegion, VESIT",
+    "role": "Jr. Public Relations Officer",
+    "kind": "Leadership",
+    "start": "2023-08",
+    "end": "2024-08",
+    "bullets": [
+      "Secured sponsorships and partnerships for the annual Hack-AI-Thon.",
+      "Planned technical events with cross-functional student teams and handled communication with sponsors, speakers and participants."
+    ]
+  },
+  {
+    "org": "Universal Human Values Club, VESIT",
+    "role": "Student Member",
+    "kind": "Leadership",
+    "start": "2023-07",
+    "end": "2025-07",
+    "bullets": [
+      "Led content planning and communication for college events.",
+      "Ran the club's social media, promotions and event documentation."
+    ]
+  },
+  {
+    "org": "National Service Scheme (NSS)",
+    "role": "Volunteer",
+    "kind": "Volunteering",
+    "start": "2023-06",
+    "end": "2025-06",
+    "bullets": [
+      "Village surveys, awareness campaigns, fundraising drives and medical camps.",
+      "Collected and analysed household survey data to identify community needs."
+    ]
+  }
+]

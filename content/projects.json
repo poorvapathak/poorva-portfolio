@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "youtube-trends-analytics",
+    "order": 1,
+    "featured": true,
+    "title": "YouTube Trends Business Analytics",
+    "insight": "What actually makes a video trend across categories and regions",
+    "summary": "Exploratory data analysis and time-series modelling on 52K+ records across 20+ datasets to find what drives content popularity and engagement, with visuals made for content planning.",
+    "type": "Python · EDA · Time series",
+    "stack": ["Python", "Pandas", "Matplotlib", "Seaborn"],
+    "links": { "github": "https://github.com/poorvapathak/YouTube-Global-Trends-Analysis" },
+    "image": { "src": "/assets/projects/youtube-trends-analytics.svg", "alt": "Bar chart of engagement by video category, with one category highlighted" },
+    "highlights": [
+      "Cleaned and combined 52K+ records from 20+ regional datasets.",
+      "Compared engagement across content categories and regions.",
+      "Time-series view of how trending videos gain and lose traction.",
+      "Charts written to answer content-planning questions, not just describe data."
+    ]
+  },
+  {
+    "slug": "doctor-event-attendance-prediction",
+    "order": 2,
+    "featured": true,
+    "title": "Doctor Event Attendance Prediction",
+    "insight": "Predicting which doctors will show up, so events land on the right day",
+    "summary": "A Random Forest model trained on doctors' shift and activity patterns that predicts how likely each doctor is to attend a seminar, helping organisers pick timings with higher turnout.",
+    "type": "ML model · Predictive analytics",
+    "stack": ["Python", "Pandas", "NumPy", "Scikit-learn", "Random Forest", "Matplotlib"],
+    "links": { "github": "https://github.com/poorvapathak/Doctor_Survey" },
+    "image": { "src": "/assets/projects/doctor-event-attendance-prediction.svg", "alt": "Dot plot of predicted attendance probability by time slot" },
+    "highlights": [
+      "Feature engineering on work shifts and activity patterns.",
+      "Random Forest classifier for attendance likelihood.",
+      "Turns predictions into a recommended time window for events.",
+      "Built as a reusable approach for other attendance problems."
+    ]
+  },
+  {
+    "slug": "linkedin-lead-extractor",
+    "order": 3,
+    "featured": true,
+    "title": "Google CSE LinkedIn Lead Extractor",
+    "insight": "From a job title and a city to a clean lead list in one run",
+    "summary": "A lead-discovery tool that builds targeted searches from job titles and locations, pulls public LinkedIn results through Google's Custom Search API, parses names and roles, and exports a CSV.",
+    "type": "Automation · Data collection",
+    "stack": ["Python", "Google Custom Search API", "Requests", "Pandas", "Regex"],
+    "links": { "github": "https://github.com/poorvapathak/Google-CSE-LinkedIn-Lead-Extractor" },
+    "image": { "src": "/assets/projects/linkedin-lead-extractor.svg", "alt": "Pipeline diagram from search query to parsed CSV" },
+    "highlights": [
+      "Generates search queries from job titles and locations.",
+      "Parses name, company and role from public results.",
+      "Exports deduplicated results to CSV for review."
+    ]
+  },
+  {
+    "slug": "hindi-named-entity-recognition",
+    "order": 4,
+    "featured": true,
+    "title": "Named Entity Recognition for Hindi",
+    "insight": "Teaching a probabilistic model to spot names, places and organisations in Hindi",
+    "summary": "An HMM and Viterbi decoding pipeline that tags named entities in Hindi text, with preprocessing, smoothing and rule-based heuristics, evaluated with standard classification metrics.",
+    "type": "NLP · HMM · Viterbi",
+    "stack": ["Python", "NLP", "HMM", "Viterbi", "WikiANN", "Regex"],
+    "links": { "github": "https://github.com/poorvapathak/Named-Entity-Recognition-for-Hindi" },
+    "image": { "src": "/assets/projects/hindi-named-entity-recognition.svg", "alt": "Hindi sentence with words tagged as person, location and organisation" },
+    "highlights": [
+      "Trained on the WikiANN Hindi dataset.",
+      "Smoothing and rule-based heuristics for unseen words.",
+      "Precision, recall and F1 per entity type."
+    ]
+  },
+  {
+    "slug": "readle-reading-app",
+    "order": 5,
+    "featured": true,
+    "title": "ReaDle — Reading App",
+    "insight": "A Kindle-inspired reading app built in Flutter",
+    "summary": "A consumer reading app with library, reader and account screens, built with Flutter and Firebase.",
+    "type": "App · Flutter",
+    "stack": ["Dart", "Flutter", "Firebase"],
+    "links": { "github": "https://github.com/poorvapathak/ReaDle_Amazon_Kindle_Clone" },
+    "image": { "src": "/assets/projects/readle-reading-app.svg", "alt": "Phone mockup showing an open book" },
+    "highlights": [
+      "User-facing screens and navigation flows.",
+      "Firebase backend for users and content."
+    ]
+  }
+]

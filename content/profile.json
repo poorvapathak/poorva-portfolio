@@ -1,0 +1,52 @@
+{
+  "name": "Poorva Pathak",
+  "initials": "PP",
+  "role": "Data & Product Analyst",
+  "headline": "I turn messy data into product decisions.",
+  "location": "Mumbai, India",
+  "email": "pathakpoorva16@gmail.com",
+  "availability": "Open to Data Analyst, Product Analyst and junior Data Science roles",
+  "photo": null,
+  "resume": {
+    "file": "/resume/Poorva_Pathak_Resume.pdf",
+    "downloadName": "Poorva_Pathak_Resume.pdf"
+  },
+  "socials": [
+    { "label": "Email", "handle": "pathakpoorva16@gmail.com", "url": "mailto:pathakpoorva16@gmail.com", "icon": "mail" },
+    { "label": "LinkedIn", "handle": "in/poorva-pathak", "url": "https://www.linkedin.com/in/poorva-pathak/", "icon": "linkedin" },
+    { "label": "GitHub", "handle": "poorvapathak", "url": "https://github.com/poorvapathak", "icon": "github" }
+  ],
+  "hero": {
+    "lead": [
+      "I'm a Junior Product Analyst at Sciative Solutions, and an AI & Data Science engineer by training.",
+      "I write SQL, build dashboards and data pipelines, and work with design and engineering to find what's broken, why users drop off, and where the business is leaving value on the table."
+    ],
+    "note": "Most recently I helped lift product-matching accuracy to about 97% and took a new website feature from research to launch in two days."
+  },
+  "stats": [
+    { "value": "~97%", "label": "product-matching accuracy at Sciative" },
+    { "value": "2 days", "label": "from research to live feature" },
+    { "value": "93.5%", "label": "accuracy in my peer-reviewed RAG paper" },
+    { "value": "8.53", "label": "CGPA, B.E. AI & Data Science" }
+  ],
+  "about": {
+    "paragraphs": [
+      "I studied Artificial Intelligence and Data Science at VESIT in Mumbai, and I've spent the last year and a half working across product analytics, data analysis and full-stack AI development.",
+      "At Sciative I work on pricing and competitive-intelligence data for e-commerce: finding where product matching fails, writing requirements, testing what ships and tracking how it performs. Before that I traced user journeys in PostHog and SQL at Workik, built an AI sales-intelligence platform end to end at Analytica Soft Tech, and automated lead pipelines at Ozibook.",
+      "I'm most at home where the business question meets the data: cleaning it, querying it, and turning it into something a team can act on. Next I want to go deeper into data science and machine learning."
+    ],
+    "facts": [
+      { "label": "Based in", "value": "Mumbai, India" },
+      { "label": "Role", "value": "Jr. Product Analyst, Sciative" },
+      { "label": "Education", "value": "B.E. AI & Data Science, VESIT" },
+      { "label": "Tools", "value": "SQL · Python · Excel · Power BI · PostHog" },
+      { "label": "Experience", "value": "4 roles since 2025" },
+      { "label": "Open to", "value": "Data · Product · Business Analyst roles" }
+    ]
+  },
+  "seo": {
+    "title": "Poorva Pathak | Data & Product Analyst",
+    "description": "Poorva Pathak is a data and product analyst in Mumbai working with SQL, Python, Excel, Power BI and product analytics.",
+    "siteUrl": "https://poorva-portfolio.vercel.app"
+  }
+}
