@@ -276,6 +276,12 @@ h4,
   transform: none;
 }
 
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
 /* Avatar placeholder orbit */
 @keyframes orbit {
   to {
